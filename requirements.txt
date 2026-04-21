@@ -371,7 +371,7 @@ python-dateutil==2.9.0.post0
     # via
     #   -c requirements/common-constraints.txt
     #   posthog
-python-dotenv==1.1.0
+python-dotenv==1.2.2
     # via
     #   -c requirements/common-constraints.txt
     #   litellm
